@@ -20,7 +20,7 @@ const Footer = () => {
 
   useEffect(() => {
     // Fetch GitHub repository information
-    fetch("https://api.github.com/Atish2235/")
+    fetch("https://api.github.com/Karuna2107/")
       .then((res) => res.json())
       .then((json) => {
         const { stargazers_count, forks_count } = json;
@@ -38,13 +38,13 @@ const Footer = () => {
       <SocialIcons />
 
       {/* GitHub repository link */}
-      <a className="footer-link" href="https://github.com/Atish2235/">
+      <a className="footer-link" href="https://github.com/Karuna2107/">
         <span>
           <AiOutlineStar /> {gitHubInfo.stars} <BiGitRepoForked />
           {gitHubInfo.forks} - Give this project a star!
         </span>
         <p>
-          <span>▷</span> Designed and built by Atish Shinde &copy; {currentYear}
+          <span>▷</span> Designed and built by Karuna Londhe &copy; {currentYear}
         </p>
         <p>All views and work are my own</p>
       </a>

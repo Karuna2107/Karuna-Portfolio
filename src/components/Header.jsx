@@ -35,7 +35,7 @@ const Header = () => {
             whileTap={{ scale: 0.9 }}
             className="logo"
             src={logo}
-            alt="Atish Shinde's Logo"
+            alt="Karuna Londhe's Logo"
             style={{
               width: "clamp(60px, 16vw, 84px)",
               height: "auto",

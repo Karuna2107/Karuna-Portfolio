@@ -7,7 +7,7 @@
     "image3": "/projectImages/kartz3.png",
     "body": "KArtz is a full-stack MERN web application designed for buying and selling posters online. It features a modern UI with separate admin and customer dashboards. Admins can upload posters, manage inventory, and track orders, while users can browse, add items to cart or wishlist, and securely purchase products.\n\nThe platform includes authentication, order history, and real-time interaction between admin and customers for quick query resolution. The project demonstrates strong skills in full-stack development, API integration, and user experience design.\n\nFuture enhancements include AI-based recommendations, poster customization, chatbot support, and multilingual support.",
     "technologies": ["React.js", "Node.js", "Express.js", "MongoDB", "CSS", "JavaScript"],
-    "github": "https://github.com/Atish2235",
+    "github": "https://github.com/Karuna2107",
     "deployed": "",
     "bgcolor": "#1f1f1f",
     "id": "1"
@@ -20,7 +20,7 @@
     "image3": "/projectImages/network3.png",
     "body": "This project is a real-time network monitoring dashboard that tracks system and network performance metrics such as CPU usage, memory usage, uptime, latency, jitter, and packet loss.\n\nBuilt using Python with tools like Scapy and Nmap, the system captures and analyzes network packets. It also features a web-based dashboard displaying graphs for IP traffic, CPU usage, and Wi-Fi activity.\n\nAdditional features include CSV export for network data, detection of nearby devices, and a responsive UI with dark mode support. This project highlights strong knowledge of networking concepts and real-time data visualization.",
     "technologies": ["Python", "Scapy", "Nmap", "HTML", "CSS", "JavaScript"],
-    "github": "https://github.com/Atish2235",
+    "github": "https://github.com/Karuna2107",
     "deployed": "",
     "bgcolor": "#0f172a",
     "id": "2"
@@ -33,7 +33,7 @@
     "image3": "/projectImages/remote3.png",
     "body": "This project enables a mobile device to function as a remote controller for a laptop using Wi-Fi connectivity. It allows users to control mouse, keyboard, PowerPoint presentations, and media playback remotely.\n\nDeveloped using Java, the application connects devices using IP-based communication. It provides a smooth and responsive control experience, making it useful for presentations and remote system interaction.\n\nThis project demonstrates practical implementation of networking, client-server communication, and real-world usability.",
     "technologies": ["Java", "Networking", "Socket Programming"],
-    "github": "https://github.com/Atish2235",
+    "github": "https://github.com/Karuna2107",
     "deployed": "",
     "bgcolor": "#111827",
     "id": "3"
@@ -46,7 +46,7 @@
     "image3": "/projectImages/resume3.png",
     "body": "The Resume Matching System is a web-based application that analyzes resumes and matches them with job descriptions using natural language processing techniques.\n\nIt helps recruiters filter candidates efficiently by ranking resumes based on relevance and skills. The system processes text data, extracts key features, and computes similarity scores.\n\nThis project showcases skills in NLP, machine learning, and building intelligent web applications for real-world hiring problems.",
     "technologies": ["Python", "NLP", "Machine Learning", "Flask", "HTML", "CSS"],
-    "github": "https://github.com/Atish2235",
+    "github": "https://github.com/Karuna2107",
     "deployed": "",
     "bgcolor": "#1e293b",
     "id": "4"
@@ -59,7 +59,7 @@
   "image3": "/projectImages/school3.png",
   "body": "The Little Learning School Website is a responsive and user-friendly web application designed to provide essential information about the school to students, parents, and staff.\n\nThe platform includes sections such as homepage, about us, courses, admissions, contact details, and announcements. It focuses on delivering a clean UI and smooth navigation to enhance user experience.\n\nThe website ensures accessibility across devices with a fully responsive design and structured layout. It serves as a digital presence for the school, helping streamline communication and improve visibility.\n\nKey Learnings:\n➤ Designed responsive layouts using modern CSS techniques\n➤ Improved UI/UX for better user engagement\n➤ Structured multi-page website with proper navigation\n➤ Gained experience in frontend development and deployment\n➤ Learned to build real-world informational websites",
   "technologies": ["HTML", "CSS", "JavaScript", "React"],
-  "github": "https://github.com/Atish2235",
+  "github": "https://github.com/Karuna2107",
   "deployed": "",
   "bgcolor": "#020617",
   "id": "5"

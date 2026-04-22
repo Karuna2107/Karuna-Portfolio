@@ -67,7 +67,7 @@ landingImage: {
               cursor: "",
             }}
             onInit={(typewriter) => {
-              typewriter.changeDelay(50).typeString("Computer Engineer").start();
+              typewriter.changeDelay(50).typeString("Bachelor of Computer Applications").start();
             }}
           />
         </motion.div>

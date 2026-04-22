@@ -1,9 +1,19 @@
 /* --- MOBILE STYLES --- */
 
+.landing .textContainer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 150px; /* was 90px */
+  z-index: 2;
+}
+
 .landing .name {
   font-size: 48px;
   letter-spacing: -3px;
+  margin-top: 0 !important; /* overrides inline marginTop from Hero.jsx on mobile */
 }
+
 .landing .description {
   font-size: 22px;
   letter-spacing: 1.5px;
@@ -23,6 +33,13 @@
 /* --- MEDIA QUERIES --- */
 
 @media (min-width: 750px) {
+  .landing .textContainer {
+    position: static;
+    left: auto;
+    right: auto;
+    bottom: auto;
+  }
+
   .landing .name {
     font-size: 70px;
   }

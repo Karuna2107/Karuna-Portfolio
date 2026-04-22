@@ -21,7 +21,7 @@ const SocialIcons = () => {
 
   return (
     <div className="socialIcons" style={styles.socialIcons}>
-      <a className="icon" style={styles.icon} href="https://github.com/Atish2235">
+      <a className="icon" style={styles.icon} href="https://github.com/Karuna2107">
         {/* GitHub Icon */}
         <motion.i
           initial={{ y: 100, opacity: 0 }}
@@ -32,7 +32,7 @@ const SocialIcons = () => {
           title="Michael Yeates' GitHub Profile"
         ></motion.i>
       </a>
-      <a className="icon" style={styles.icon} href="https://www.linkedin.com/in/atish-shinde-atish1304/">
+      <a className="icon" style={styles.icon} href="https://www.linkedin.com/in/karuna-londhe-185420370/">
         {/* LinkedIn Icon */}
         <motion.i
           initial={{ y1: 100, opacity: 0 }}
@@ -43,7 +43,7 @@ const SocialIcons = () => {
           title="Michael Yeates' LinkedIn Profile"
         ></motion.i>
       </a>
-      <a className="icon" style={styles.icon} href="https://www.instagram.com/atish___.1304/">
+      <a className="icon" style={styles.icon} href="https://www.instagram.com/karuna_londhe_185420370/">
         {/* Instagram Icon */}
         <motion.i
           initial={{ y: 100, opacity: 0 }}
@@ -54,7 +54,7 @@ const SocialIcons = () => {
           title="Michael Yeates' Instagram Profile"
         ></motion.i>
       </a>
-      <a className="icon" style={styles.icon} href="https://twitter.com/mdyeates">
+      <a className="icon" style={styles.icon} href="https://twitter.com/Karuna2107">
         {/* Twitter Icon */}
         <motion.i
           initial={{ y: 100, opacity: 0 }}

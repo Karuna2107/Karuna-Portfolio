@@ -40,9 +40,9 @@ import Experience from "./pages/experience/Experience";
 function App() {
   // Personal details for the user
   const personalDetails = {
-    name: "Atish Shinde",
+    name: "Karuna Londhe",
     location: "India",
-    email: "atishshinde2235@gmail.com",
+    email: "karunalondhe926@gmail.com",
     brand:
       "My unique blend of technical expertise, creative thinking, and background in psychology allows me to approach each project with a deep understanding of the end user's perspective, resulting in highly effective user-centred digital products.",
   };

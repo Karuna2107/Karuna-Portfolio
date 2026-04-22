@@ -101,7 +101,7 @@ const AboutMe = ({ name }) => {
               </motion.h4>
 
               <motion.h5 variants={paragraphVariants}>
-                I'm Atish Shinde, a Computer Engineer.
+                I'm Karuna Londhe, a Bachelor of Computer Applications Student.
               </motion.h5>
 
               <motion.div
@@ -113,7 +113,7 @@ const AboutMe = ({ name }) => {
                 <motion.p variants={paragraphVariants}>
                   I’m a passionate{" "}
                   <span style={{ color: "var(--hl-color)" }}>
-                    Computer Engineer
+                    Bachelor of Computer Applications Student
                   </span>{" "}
                   with a strong interest in{" "}
                   <span style={{ color: "var(--hl-color)" }}>
